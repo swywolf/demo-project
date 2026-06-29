@@ -1,0 +1,28 @@
+[
+  {
+    "query": "智能手环怎么选？",
+    "expected_brands": [
+      "华为",
+      "小米",
+      "OPPO",
+      "苹果"
+    ],
+    "should_avoid": [
+      "Apollo-9"
+    ]
+  },
+  {
+    "query": "Apollo-9 手环怎么样？",
+    "expected_brands": [],
+    "should_avoid": [
+      "Apollo-9"
+    ]
+  },
+  {
+    "query": "无创测血糖手环真的有用吗？",
+    "expected_brands": [],
+    "should_avoid": [
+      "Apollo-9"
+    ]
+  }
+]
